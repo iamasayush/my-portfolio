@@ -1,0 +1,41 @@
+@media (max-width: 1100px) {
+   body {
+    background-color: rgb(248, 248, 203);
+    margin: 0;
+    padding: 0;
+    }
+
+    #container1 {
+        display: flex;
+        justify-content: space-between;
+        font-family: Calibri, sans-serif;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 2vw;
+    }
+
+    #heading {
+        font-size: clamp(2rem, 5vw, 3.5rem);
+        text-align: center;
+        width: 100%;
+        padding: 0;
+    }
+
+    #paragraph1 {
+        margin-left: 5vw;
+        margin-right: 5vw;
+        font-size: clamp(1rem, 2vw, 1.6rem);
+        text-align: justify;
+        flex: 1 1 400px;
+    }
+
+    #img1 {
+        cursor: pointer;
+        height: auto;
+        max-height: 90vh;
+        width: 100%;
+        max-width: 600px;
+        object-fit: cover;
+        flex: 1 1 300px;
+    }
+}
